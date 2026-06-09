@@ -1,0 +1,8 @@
+_internal/
+C盘清理工具.exe
+*.exe
+*.pyc
+__pycache__/
+dist/
+build/
+*.spec
